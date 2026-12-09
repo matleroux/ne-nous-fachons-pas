@@ -1,0 +1,422 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body><template id="head0"><title>Ne nous fâchons pas</title>
+<meta name="claude:search" content="Petit manuel de discussion pour les repas de famille, en style d’affiche de cinéma des années 70. On choisit un thème parmi treize et on lit sa fiche : un constat, une question pour lancer la conversation, les propositions de David Lisnard et l’idée reçue à démonter. Aussi : les objections courantes et des règles de savoir-vivre à table.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&amp;family=Archivo:ital,wght@0,400;0,600;0,800;1,400;1,600&amp;family=Archivo+Narrow:wght@600;700&amp;display=swap" rel="stylesheet"></template>
+<title>Ne nous fâchons pas</title>
+<meta name="claude:search" content="Petit manuel de discussion pour les repas de famille, en style d’affiche de cinéma des années 70. On choisit un thème parmi treize et on lit sa fiche : un constat, une question pour lancer la conversation, les propositions de David Lisnard et l’idée reçue à démonter. Aussi : les objections courantes et des règles de savoir-vivre à table.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&amp;family=Archivo:ital,wght@0,400;0,600;0,800;1,400;1,600&amp;family=Archivo+Narrow:wght@600;700&amp;display=swap" rel="stylesheet">
+<style id="css">
+/* VOICE occasion : affiche de cinéma populaire, chaleureuse et malicieuse
+   IDEA le site se comporte comme un hall de cinéma de quartier : une affiche-titre, un mur de 13 affiches, des tickets d'entrée, une carte de bistrot
+   PICTURE le bandeau peint (la baffe, la mer, le village) avec le titre posé sur sa marge de papier
+   COLOUR ivoire papier #F1E7CE, rouge affiche #A52F28, bleu nuit #243B48, ocre #E8B94E
+   TYPE Bowlby One SC (lettrage d'affiche) + Archivo / Archivo Narrow
+   LAYOUT titre en haut, scène pleine largeur, trois tickets qui chevauchent la scène ; téléphone : titre empilé, scène 240px, tickets empilés */
+:root{color-scheme:light;--paper:#F1E7CE;--paper2:#E7D9B6;--red:#A52F28;--night:#243B48;--ochre:#E8B94E;--ink:#1d262c;--mute:#5b5546}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Bowlby One SC",Impact,sans-serif;font-weight:400;line-height:1.02;letter-spacing:-.01em;margin:0}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--night);color:var(--paper);padding-block:10px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--night);z-index:21}
+.nav .wrap{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.nav b{font-family:"Bowlby One SC";font-weight:400;font-size:17px;color:var(--ochre);margin-right:auto}
+.nav a{text-decoration:none;font:700 15px "Archivo Narrow";padding:6px 2px;border-bottom:2px solid transparent}
+.nav a:hover{border-color:var(--ochre)}
+.hero{padding-bottom:0}
+.herotop{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:end}
+.t1{display:block;color:var(--red);font-size:clamp(30px,5vw,60px)}
+.t2{display:block;color:var(--night);font-size:clamp(54px,9vw,112px);line-height:.92}
+.sub{font:700 clamp(17px,1.8vw,21px)/1.3 "Archivo Narrow";color:var(--red);margin:14px 0 0}
+.pull{border-left:6px solid var(--red);padding:4px 0 4px 18px;font-size:clamp(19px,2vw,24px);font-style:italic;line-height:1.35;margin:0}
+.pull cite{display:block;font-style:normal;font:700 15px "Archivo Narrow";color:var(--red);margin-top:8px}
+.pull small{display:block;font-style:normal;font-size:14px;color:var(--mute);margin-top:10px}
+.banner{background:#FDDA97;border-bottom:5px solid var(--night)}
+.bin{position:relative;max-width:1700px;margin:0 auto;container-type:inline-size}
+.bin img{display:block;width:100%;height:auto;-webkit-mask-image:linear-gradient(#000 92%,transparent);mask-image:linear-gradient(#000 92%,transparent)}
+.btitle{position:absolute;left:67%;right:2.5%;top:50%;transform:translateY(-50%)}
+.btitle .t1{font-size:3.1cqw}
+.btitle .t2{font-size:4.4cqw}
+.btitle .sub{font-size:max(13px,1.3cqw);margin-top:1.1cqw;max-width:24ch}
+.herobot{padding-bottom:clamp(36px,5vw,64px)}
+.herobot .pull{max-width:62ch}
+.tickets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;position:relative;margin-top:30px}
+.tk{display:grid;grid-template-columns:64px minmax(0,1fr);background:var(--paper);border:3px solid var(--night);text-decoration:none;box-shadow:6px 6px 0 var(--night);transition:transform .15s,box-shadow .15s}
+.tk:hover{transform:translate(-2px,-2px);box-shadow:9px 9px 0 var(--night)}
+.tk:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--night)}
+.tk .stub{background:var(--red);color:var(--paper);font:28px "Bowlby One SC";display:grid;place-items:center;border-right:3px dashed var(--paper)}
+.tk:nth-child(2) .stub{background:var(--night)}
+.tk:nth-child(3) .stub{background:var(--ochre);color:var(--night)}
+.tk div{padding:14px 16px}
+.tk h3{font-size:21px;color:var(--night)}
+.tk q{display:block;font:italic 600 17px/1.3 Archivo;color:var(--red);margin:4px 0 6px;quotes:"« " " »"}
+.tk p{margin:0;font-size:14.5px;line-height:1.45;color:var(--mute)}
+.sechead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:28px}
+.sechead h2{font-size:clamp(34px,5vw,54px)}
+.sechead p{margin:0;font-size:17px}
+.themes{background:var(--night);color:var(--paper)}
+.themes h2{color:var(--ochre)}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:14px}
+.tc{display:block;text-decoration:none;color:var(--paper);transition:transform .15s}
+.tc:hover{transform:translateY(-4px) rotate(-.6deg)}
+.tc .pst{aspect-ratio:3/4;box-shadow:5px 5px 0 rgba(0,0,0,.35)}
+.tc .pst svg{display:block;width:100%;height:100%}
+.tc b{display:block;font:400 15px/1.1 "Bowlby One SC";margin-top:10px;color:var(--ochre)}
+.tc i{display:block;font-size:13.5px;line-height:1.35;margin-top:4px;opacity:.9}
+.obj{background:var(--paper)}
+.objg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;align-items:start}
+.bubbles{display:flex;flex-wrap:wrap;gap:10px}
+.bub{position:relative;background:#fff8e6;border:2.5px solid var(--night);border-radius:22px;padding:9px 15px;font:600 15px/1.3 Archivo;text-align:left;color:var(--ink);margin-bottom:8px}
+.bub::after{content:"";position:absolute;left:22px;bottom:-11px;width:16px;height:16px;background:inherit;border-right:2.5px solid var(--night);border-bottom:2.5px solid var(--night);transform:skewX(30deg) rotate(45deg) scale(.7)}
+.bub em{font-style:normal;color:var(--red)}
+.bub:hover{background:#fff}
+.bub[aria-pressed=true]{background:var(--red);color:var(--paper);border-color:var(--red)}
+.bub[aria-pressed=true] em{color:var(--ochre)}
+.panel{position:sticky;top:76px;background:var(--night);color:var(--paper);padding:clamp(20px,3vw,32px);box-shadow:8px 8px 0 var(--red)}
+.panel h3{font-size:clamp(22px,2.6vw,30px);color:var(--ochre)}
+.panel ol{list-style:none;padding:0;margin:20px 0 0;counter-reset:s}
+.panel li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid rgba(241,231,206,.22)}
+.panel li::before{content:counter(s);font:22px "Bowlby One SC";color:var(--night);background:var(--ochre);width:36px;height:36px;border-radius:50%;display:grid;place-items:center}
+.panel li b{display:block;font:700 16px "Archivo Narrow";color:var(--ochre)}
+.panel li p{margin:2px 0 0;font-size:15.5px}
+.panel li ul{margin:6px 0 0;padding-left:18px;font-size:15px}
+.panel .go{display:inline-block;margin:8px 8px 0 0;background:var(--paper);color:var(--night);border:0;padding:8px 12px;font:700 14px "Archivo Narrow";text-decoration:none}
+.sv{background:var(--ochre)}
+.svg2{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:32px;align-items:start}
+.menu{background:var(--paper);border:3px solid var(--night);outline:3px solid var(--night);outline-offset:6px;padding:clamp(20px,3vw,36px);margin:8px}
+.menu h3{text-align:center;color:var(--red);font-size:clamp(24px,3vw,34px)}
+.menu .lede{text-align:center;font-style:italic;margin:8px auto 18px;max-width:46ch}
+.menu ol{list-style:none;padding:0;margin:0;columns:2;column-gap:32px}
+.menu li{break-inside:avoid;padding:10px 0;border-top:1px dotted var(--night)}
+.menu li b{display:flex;gap:8px;font:700 17px/1.25 "Archivo Narrow";color:var(--night)}
+.menu li b span{font-family:"Bowlby One SC";font-weight:400;color:var(--red);min-width:1.6em}
+.menu li p{margin:3px 0 0;font-size:15px;line-height:1.45}
+.draw{background:var(--night);color:var(--paper);padding:24px;box-shadow:8px 8px 0 var(--red)}
+.draw h3{color:var(--ochre);font-size:26px}
+.card{background:var(--paper);color:var(--ink);margin:16px 0;padding:22px;min-height:190px;border:3px solid var(--ochre);transition:transform .35s}
+.card.flip{animation:fl .45s ease}
+@keyframes fl{0%{transform:rotate(-4deg) scale(.94);opacity:.3}100%{transform:none;opacity:1}}
+.card .n{font:44px/1 "Bowlby One SC";color:var(--red)}
+.card b{display:block;font:700 20px/1.25 "Archivo Narrow";margin:6px 0}
+.card p{margin:0}
+.btn{background:var(--red);color:var(--paper);border:0;padding:12px 18px;font:700 16px "Archivo Narrow";box-shadow:4px 4px 0 var(--ochre)}
+.btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ochre)}
+.phr{list-style:none;padding:0;margin:22px 0 0}
+.phr li{display:flex;gap:10px;align-items:center;justify-content:space-between;border-top:1px solid rgba(241,231,206,.25);padding:10px 0;font-style:italic}
+.phr button{flex:none;background:transparent;color:var(--ochre);border:1.5px solid var(--ochre);font:700 13px "Archivo Narrow";padding:5px 9px;font-style:normal}
+.disc{margin:18px 0 0;font-size:14px;color:var(--mute)}
+.disc a{color:var(--red)}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.ctab{display:inline-block;background:var(--red);color:var(--paper);text-decoration:none;padding:13px 20px;font:700 17px "Archivo Narrow";box-shadow:4px 4px 0 var(--night)}
+.ctab:hover{transform:translate(-1px,-1px);box-shadow:6px 6px 0 var(--night)}
+.ctab.alt{background:var(--paper);color:var(--night);border:3px solid var(--night)}
+.foot .cta .ctab{box-shadow:4px 4px 0 var(--ochre)}
+.foot .cta .ctab.alt{background:transparent;color:var(--paper);border-color:var(--paper)}
+.foot{background:var(--night);color:var(--paper)}
+.foot .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.foot h3{color:var(--ochre);font-size:20px;margin-bottom:8px}
+.foot p,.foot li{font-size:15px;line-height:1.5}
+.foot ul{padding-left:18px;margin:0}
+.foot a{color:var(--ochre);overflow-wrap:anywhere}
+.foot .big{font:clamp(26px,4vw,40px)/1.05 "Bowlby One SC";color:var(--paper);margin:0 0 28px}
+.foot small{display:block;margin-top:28px;opacity:.75;font-size:13px}
+.ch{position:fixed;inset:0;z-index:50;background:var(--paper);overflow-y:auto;overscroll-behavior:contain}
+.chbar{position:sticky;top:0;z-index:2;background:var(--night);color:var(--paper);display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding-top:calc(10px + env(safe-area-inset-top,0px));padding-bottom:10px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.chbar button{background:transparent;color:var(--paper);border:1.5px solid rgba(241,231,206,.5);padding:7px 12px;font:700 14px "Archivo Narrow"}
+.chbar button:hover{border-color:var(--ochre);color:var(--ochre)}
+.chbar span{margin-left:auto;font:700 14px "Archivo Narrow";color:var(--ochre)}
+.chbody{display:grid;grid-template-columns:340px minmax(0,1fr);gap:clamp(24px,4vw,56px);max-width:1240px;margin:0 auto;padding-block:32px 64px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.chpost{position:sticky;top:76px;align-self:start}
+.chpost .pst{aspect-ratio:3/4;box-shadow:8px 8px 0 var(--night)}
+.chpost svg{display:block;width:100%;height:100%}
+.chpost p{font-size:13px;color:var(--mute);margin:14px 0 0}
+#chtitle{font-size:clamp(32px,4.5vw,52px);color:var(--night)}
+.hook{font:italic 600 clamp(19px,2.2vw,24px)/1.35 Archivo;color:var(--red);margin:12px 0 22px}
+.opener{background:var(--night);color:var(--paper);padding:18px 22px;border-radius:26px 26px 26px 4px;max-width:62ch}
+.opener span{font:700 14px "Archivo Narrow";color:var(--ochre)}
+.opener small{display:block;margin-top:10px;font-size:13px;opacity:.75}
+.opener p{margin:4px 0 0;font-size:18px;line-height:1.45}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin:30px 0 0;border-bottom:3px solid var(--night)}
+.acts button{background:var(--paper2);border:0;border-radius:4px 4px 0 0;padding:10px 14px;font:700 15px "Archivo Narrow";color:var(--night);text-align:left}
+.acts button b{font-family:"Bowlby One SC";font-weight:400;color:var(--red);margin-right:6px}
+.acts button[aria-selected=true]{background:var(--night);color:var(--paper)}
+.acts button[aria-selected=true] b{color:var(--ochre)}
+.act{padding:24px 0 8px;max-width:68ch;min-height:300px}
+.act h3{font-size:26px;color:var(--night)}
+.act .lead{font-style:italic;color:var(--mute);margin:4px 0 14px}
+.act ul{padding-left:0;list-style:none;margin:0}
+.act li{position:relative;padding:9px 0 9px 30px;border-top:1px dotted rgba(36,59,72,.35);font-size:16.5px}
+.act li::before{content:"";position:absolute;left:4px;top:17px;width:12px;height:12px;background:var(--red);transform:rotate(45deg)}
+.act p{font-size:16.5px}
+.act blockquote,.relance{margin:18px 0 0;padding:16px 20px;background:var(--paper2);border-left:6px solid var(--red);font-style:italic;font-size:17px}
+.relance{border-color:var(--ochre);background:var(--night);color:var(--paper);font-style:normal}
+.relance b{display:block;font:700 14px "Archivo Narrow";color:var(--ochre)}
+.constat{background:var(--ochre);color:var(--night);padding:14px 18px;margin:0 0 14px;font-size:16.5px;line-height:1.45}
+.constat small{display:block;margin-top:8px;font-size:13px;opacity:.8}
+.constat b{display:block;font:700 14px "Archivo Narrow";color:var(--red)}
+.act .src{font-size:13.5px;color:var(--mute);margin:14px 0 0}
+.act .src a{color:var(--red);font-weight:600;white-space:nowrap}
+.subs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.subs a{text-decoration:none;border:2.5px solid var(--night);padding:7px 13px;font:700 15px "Archivo Narrow";color:var(--night);border-radius:20px}
+.subs a:hover{background:var(--paper2)}
+.subs a[aria-current=true]{background:var(--red);border-color:var(--red);color:var(--paper)}
+.fiche{display:grid;gap:18px;margin-top:6px;max-width:70ch}
+.fb{padding:18px 22px}
+.fb h3{font-size:22px;margin:0 0 8px}
+.fb p{margin:0;font-size:17px;line-height:1.5}
+.fb small{display:block;margin-top:8px;font-size:13px;opacity:.8}
+.fb-fact{background:var(--ochre);color:var(--night)}
+.fb-fact h3{color:var(--red)}
+.fb-q{background:var(--night);color:var(--paper);border-radius:26px 26px 26px 4px}
+.fb-q h3{color:var(--ochre);font:700 15px "Archivo Narrow"}
+.fb-q p{font-size:19px}
+.fb-prop{padding:4px 0}
+.fb-prop h3{color:var(--night)}
+.fb-prop ul{padding-left:0;list-style:none;margin:0}
+.fb-prop li{position:relative;padding:9px 0 9px 30px;border-top:1px dotted rgba(36,59,72,.35);font-size:16.5px}
+.fb-prop li::before{content:"";position:absolute;left:4px;top:17px;width:12px;height:12px;background:var(--red);transform:rotate(45deg)}
+.fb-prop .src{font-size:13.5px;color:var(--mute);margin-top:12px}
+.fb-ir{background:var(--paper2);border-left:6px solid var(--red)}
+.fb-ir h3{color:var(--red)}
+.fb-ir .iro{font:italic 600 19px/1.35 Archivo;color:var(--night);margin-bottom:10px}
+.fb-ir .irr b{font:700 15px "Archivo Narrow";color:var(--red)}
+.actnav{display:flex;justify-content:space-between;gap:10px;margin-top:20px}
+.actnav button{background:var(--paper);border:2.5px solid var(--night);padding:9px 14px;font:700 15px "Archivo Narrow";color:var(--night)}
+.actnav button:disabled{opacity:.35;cursor:default}
+#chend{margin:40px 0 0;font:clamp(22px,2.8vw,30px)/1.15 "Bowlby One SC";color:var(--red);max-width:28ch}
+:focus-visible{outline:3px solid var(--ochre);outline-offset:2px}
+@media(max-width:1060px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tc{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;align-items:center}.tc b{margin-top:0;font-size:18px}.tc i{font-size:15px}}
+@media(max-width:900px){.herotop,.sechead,.objg,.svg2{grid-template-columns:minmax(0,1fr)}.panel{position:static}.foot .cols{grid-template-columns:minmax(0,1fr)}.chbody{grid-template-columns:minmax(0,1fr)}.chpost{position:static;display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;align-items:end}.tickets{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.bin{display:flex;flex-direction:column}.btitle{position:static;transform:none;order:-1;padding:28px max(5vw,16px) 18px}.btitle .t1{font-size:clamp(28px,8vw,44px)}.btitle .t2{font-size:clamp(46px,13vw,80px)}.btitle .sub{font-size:17px;margin-top:10px}.bin img{height:250px;object-fit:cover;object-position:34% 50%}}
+@media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}.tc{display:block}.tc b{margin-top:8px;font-size:14px}.tc i{font-size:13.5px}.menu ol{columns:1}.nav a{font-size:14px}.nav b{width:100%}.acts button{flex:1 1 44%;font-size:14px}.chbar span{margin-left:0;width:100%;order:-1}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+.qq::before{content:"« "}
+.qq::after{content:" »"}
+.rt{font-style:normal}
+.edbar{position:fixed;z-index:60;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:8px;max-width:calc(100vw - 32px)}
+.edbar span{background:var(--paper);color:var(--night);border:2px solid var(--night);padding:6px 10px;font:600 14px Archivo,sans-serif}
+.edbar span:empty{display:none}
+.edbar button{background:var(--night);color:var(--paper);border:2px solid var(--night);padding:10px 16px;font:700 15px "Archivo Narrow",sans-serif;box-shadow:3px 3px 0 var(--ochre)}
+.edbar #edsave{background:var(--red);border-color:var(--red)}
+.edbar #edundo{background:var(--paper);color:var(--night)}
+.edbar button:disabled{opacity:.45;cursor:default}
+body.editing [contenteditable]{outline:2px dashed var(--ochre);outline-offset:2px;cursor:text}
+body.editing [contenteditable]:focus{outline:3px solid var(--red);background:rgba(232,185,78,.18)}
+</style>
+<div id="page">
+<nav class="nav"><div class="wrap"><b>Ne nous fâchons pas !</b><a href="#themes">Les 13 thèmes</a><a href="#objections">Les objections</a><a href="#savoir-vivre">Savoir-vivre</a></div></nav>
+
+<header class="hero">
+ <div class="banner"><div class="bin">
+  <img src="bandeau.jpg" width="2171" height="724" alt="Affiche peinte façon comédie des années 60 : un homme en costume sombre lève la main pour coller une baffe à son voisin en veste jaune, devant la mer et un village du Midi">
+  <div class="btitle"><h1><span class="t1" data-s="s1">Ne nous</span><span class="t2" data-s="s2">fâchons pas !</span></h1><p class="sub" data-s="s3">Petit manuel de discussion pour sauver les repas de famille</p></div>
+ </div></div>
+ <div class="band herobot"><div class="wrap">
+  <p class="pull"><span class="pq" data-s="s4">« On a toujours tort d’essayer d’avoir raison devant des gens qui ont toutes les bonnes raisons de croire qu’ils n’ont pas tort ! »</span><cite data-s="s5">— Raymond Devos</cite></p>
+  <div class="tickets">
+   <a class="tk" href="#themes"><span class="stub" data-s="s6">01</span><div><h3 data-s="s7">Les 13 thèmes</h3><q data-s="s8">On parle de quoi ?</q><p data-s="s9">Treize thèmes, une fiche chacun : le constat, la question qui fait réfléchir, les propositions de David Lisnard et l’idée reçue à démonter.</p></div></a>
+   <a class="tk" href="#objections"><span class="stub" data-s="s10">02</span><div><h3 data-s="s11">Les objections</h3><q data-s="s12">Ton Lisnard…</q><p data-s="s13">Les piques entendues à table, accueillies sans agressivité et démêlées pièces à l’appui.</p></div></a>
+   <a class="tk" href="#savoir-vivre"><span class="stub" data-s="s14">03</span><div><h3 data-s="s15">Petit manuel de savoir-vivre</h3><q data-s="s16">Le grand débat, sans les grands éclats.</q><p data-s="s17">Dix règles pour discuter franchement et finir le repas ensemble.</p></div></a>
+  </div>
+  <div class="cta"><a class="ctab" href="https://www.unenouvelleenergie.fr/notre-programme/">Lire le programme complet</a><a class="ctab alt" href="https://adherent.unenouvelleenergie.fr/p/QE9K29Y7">Rejoindre Nouvelle Énergie</a></div>
+  <p class="disc">Initiative militante, non officielle. En cas de doute sur une proposition, se reporter au <a href="https://www.unenouvelleenergie.fr/notre-programme/">programme de Nouvelle Énergie</a>.</p>
+ </div></div>
+</header>
+
+<section class="band themes" id="themes">
+ <div class="wrap">
+  <div class="sechead"><h2 data-s="s18">On parle de quoi ?</h2><p data-s="s19">Les treize thèmes du projet de David Lisnard. Choisissez une affiche : chaque fiche tient en quatre temps : le constat, la question qui fait réfléchir, les propositions, et l’idée reçue à démonter.</p></div>
+  <div class="grid" id="grid"></div>
+ </div>
+</section>
+
+<section class="band obj" id="objections">
+ <div class="wrap">
+  <div class="sechead"><h2 style="color:var(--red)" data-s="s20">« Ton Lisnard… »</h2><p data-s="s21">On part de la remarque, on la prend au sérieux, on sépare l’étiquette de la proposition réelle. Jamais de contre-attaque personnelle.</p></div>
+  <div class="objg">
+   <div class="bubbles" id="bubbles"></div>
+   <div class="panel" id="panel" aria-live="polite"></div>
+  </div>
+ </div>
+</section>
+
+<section class="band sv" id="savoir-vivre">
+ <div class="wrap">
+  <div class="sechead"><h2 style="color:var(--night)" data-s="s22">Le grand débat, sans les grands éclats.</h2><p data-s="s23">Ce n’est pas un thème de plus : c’est le mode d’emploi du dîner. On n’est pas obligé d’être d’accord, on est simplement obligé de laisser l’autre finir sa phrase.</p></div>
+  <div class="svg2">
+   <div class="menu"><h3 data-s="s24">Petit manuel de savoir-vivre</h3><p class="lede" data-s="s25">Servi à toutes les tables, du potage au fromage.</p><ol id="rules"></ol></div>
+   <div class="draw">
+    <h3 data-s="s26">Le ton monte ?</h3>
+    <p style="margin:6px 0 0" data-s="s27">Tirez une carte et lisez-la à voix haute.</p>
+    <div class="card" id="card"><div class="n">9</div><b>Savoir faire une pause.</b><p>Si le ton monte, on ralentit, on change de sujet ou on reprend plus tard. Le repas n’est pas un tribunal.</p></div>
+    <button class="btn" id="drawbtn">Tirer une autre carte</button>
+    <ul class="phr" id="phr"></ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer class="band foot">
+ <div class="wrap">
+  <p class="big" data-s="s28">Des idées claires pour des débats apaisés.</p>
+  <div class="cols">
+   <div><h3 data-s="s29">Pourquoi ce site</h3><p data-s="s30">Parce qu’on parle tous de politique à table, et qu’on finit souvent fâchés. Ce site présente les propositions de David Lisnard pour 2027, expliquées simplement, avec les questions et les arguments pour en parler sereinement en famille.</p></div>
+   <div><h3 data-s="s31">Comment s’en servir</h3><ul><li>Choisir un thème et parcourir sa fiche, du constat à l’idée reçue.</li><li>Face à un « Ton Lisnard… », ouvrir l’objection correspondante.</li><li>Et si le ton monte, tirer une carte du manuel de savoir-vivre.</li><li>En cas de doute sur une proposition, se reporter au programme officiel du parti.</li></ul></div>
+   <div><h3 data-s="s32">Pour aller plus loin</h3><ul><li><a href="https://www.unenouvelleenergie.fr/notre-programme/">Le programme de David Lisnard</a></li><li><a href="https://www.unenouvelleenergie.fr/">Nouvelle Énergie</a></li><li><a href="https://adherent.unenouvelleenergie.fr/p/QE9K29Y7">Adhérer à Nouvelle Énergie</a></li></ul></div>
+  </div>
+  <div class="cta"><a class="ctab" href="https://www.unenouvelleenergie.fr/notre-programme/">Lire le programme complet</a><a class="ctab alt" href="https://adherent.unenouvelleenergie.fr/p/QE9K29Y7">Rejoindre Nouvelle Énergie</a></div>
+  <small data-s="s33">Ce site est une initiative militante. Ce n’est pas un site officiel de Nouvelle Énergie. En cas de doute sur une proposition, la référence reste le programme publié sur unenouvelleenergie.fr.</small>
+ </div>
+</footer>
+
+<div class="ch" id="ch" hidden="" role="dialog" aria-modal="true" aria-labelledby="chtitle">
+ <div class="chbar"><button id="chx">← Les 13 thèmes</button><button id="chp">‹ Thème précédent</button><button id="chn">Thème suivant ›</button><span id="chpos"></span></div>
+ <div class="chbody">
+  <aside class="chpost"><div class="pst" id="chposter"></div></aside>
+  <article>
+   <h2 id="chtitle"></h2>
+   <nav class="subs" id="subtabs" hidden="" aria-label="Sous-thèmes"></nav>
+   <p class="hook qq" id="chhook"></p>
+   <div class="fiche" id="fiche"></div>
+   <div class="actnav"><span></span><button id="an">Thème suivant ›</button></div>
+  </article>
+ </div>
+</div>
+
+<div class="edbar" id="edbar" hidden=""><span id="edmsg" aria-live="polite"></span><button id="edundo" hidden="" disabled="">Annuler</button><button id="edsave" hidden="" disabled="">Enregistrer</button><button id="edtoggle">Modifier le site</button></div>
+</div>
+<script type="application/json" id="state">{"F":{"agri":{"n":"Agriculture","m":"agri","h":"Les fruits, on les importe. La paperasse, on la fait pousser sur place.","q":"On pense que plus de normes protègent le consommateur ? Alors pourquoi accepte-t-on d’importer ce qu’on interdit de produire chez nous ?","a4":["Remettre la production au cœur : réorienter la PAC vers le soutien à la production et à l’investissement.","Les mêmes règles pour tous les agriculteurs européens : fini la concurrence déloyale.","Produire nous-mêmes engrais, semences et énergie, et pouvoir stocker l’eau de l’hiver pour irriguer l’été.","Un seul interlocuteur par exploitation, moins de déclarations, et les nouvelles techniques génomiques autorisées sans délai."],"src":"programme de Nouvelle Énergie, volet Agriculture (unenouvelleenergie.fr/notre-programme).","k":"agri","fact":"En trente ans, le revenu net agricole a baissé de 40 %, et la France compte cinq fois moins d’agriculteurs qu’en 1955. Plus de 140 substances sont interdites en France alors qu’elles restent autorisées ailleurs en Europe.","ir":{"o":"il veut nous faire bouffer des pesticides.","rep":"Il demande seulement que les agriculteurs français respectent les mêmes règles que leurs voisins européens. Interdire chez nous des produits autorisés ailleurs, puis importer ce que les autres produisent avec, ne protège ni l’environnement ni le consommateur."}},"culture":{"n":"Culture","m":"culture","h":"La culture, c’est comme la confiture : moins on en a, plus on l’étatise.","q":"On trouve ringard de faire étudier les mêmes grandes œuvres à tous les élèves ? Mais alors, qui transmettra la culture aux enfants dont les parents ne l’ont pas reçue ?","a4":["Un grand ministère de l’Instruction publique, de la Recherche et de la Culture, pour transmettre notre patrimoine commun.","Une liste d’œuvres littéraires, musicales et picturales que tout élève aura étudiées avant la fin du collège.","Des œuvres jugées sur leur valeur, pas sur l’identité de leurs auteurs.","Des institutions culturelles subventionnées libérées des logiques militantes.","Investir dans le patrimoine et faire de l’économie créative une vraie filière."],"src":"programme de Nouvelle Énergie, volet Culture (unenouvelleenergie.fr/notre-programme).","k":"culture","fact":"La culture française vient de la raison grecque, du droit romain, de l’héritage judéo-chrétien et de l’esprit des Lumières. Chaque Français, quelles que soient son origine, sa couleur de peau et ses croyances, en est le dépositaire.","ir":{"o":"il est quand même sacrément réactionnaire.","rep":"Transmettre Molière, Bach ou Delacroix à tous les enfants, quelle que soit leur origine, ce n’est pas regarder en arrière : c’est donner à chacun les mêmes clés. À Cannes, ses cours de philosophie, de grec et de latin affichent complet jusque dans les quartiers modestes."}},"eco":{"n":"Entreprises","h":"Pour créer des emplois, faudrait déjà arrêter de faire fuire ceux qui les créent.","m":"eco","q":"On pense que la France souffre de trop de libéralisme ? Avec 46 % de la richesse nationale prise en impôts et cotisations, le record de l’Union européenne, où est-il, ce libéralisme ? Et pourquoi seul le libéralisme aurait-il droit au qualificatif d’« ultra », quand on ne parle jamais d’une gauche ultra-collectiviste ou d’une droite ultra-souverainiste ?","a4":["Baisser la dépense publique d’abord : 80 milliards d’économies dès la première année, pour baisser les prélèvements.","Supprimer ou fusionner les 1 200 agences de l’État.","Réduire drastiquement les normes et la paperasse.","Un État plus efficace : 400 000 départs en retraite de fonctionnaires non remplacés, et 320 000 agents mieux payés et redéployés sur le terrain."],"src":"programme de Nouvelle Énergie, volet Économie (unenouvelleenergie.fr/notre-programme).","k":"eco","fact":"L’État compte 1 200 agences et opérateurs, et les lois et règlements dépassent 367 000 articles. Autant de normes et de formulaires que les entreprises doivent absorber avant même de produire.","ir":{"o":"il est libéral mode ultra.","rep":"Il veut un État plus efficace, pas un État absent : 320 000 fonctionnaires mieux payés et redéployés vers le terrain. Avec 1 200 agences et des normes partout, la France est tout sauf un pays ultra-libéral."}},"trav":{"n":"Travail","h":"Le travail, c’est la santé. Le chômage, ça conserve… mais ça nourrit mal.","m":"travail","q":"On pense qu’il suffit d’augmenter les salaires par la loi ? Mais si l’employeur paie déjà 5 000 € pour que le salarié en touche 2 500, où passe la différence ?","a4":["Baisser les charges sur le travail grâce aux économies de l’État : plus de salaire net.","Une allocation sociale unique, pour que travailler rapporte toujours plus que ne pas travailler.","Moins de normes et de bureaucratie, pour que les entreprises puissent embaucher.","Des liens forts entre écoles et entreprises, et le préapprentissage dès la 4e."],"src":"programme de Nouvelle Énergie, volet Économie (unenouvelleenergie.fr/notre-programme).","k":"trav","fact":"Un salaire moyen coûte plus de 5 000 € par mois à son employeur, quand le salarié en touche à peine plus de 2 500 €.","ir":{"o":"il ne pense qu’aux patrons.","rep":"Entre ce que paie l’employeur et ce que touche le salarié, la moitié part en prélèvements. Baisser ces charges, c’est d’abord augmenter le salaire net. Et avec l’allocation unique, travailler rapportera toujours plus que ne pas travailler. Il veut même supprimer toutes les aides aux entreprises, en échange d’une baisse des cotisations : cotiser moins pour gagner plus."}},"ret":{"n":"Retraites","h":"La retraite, c’est formidable. Encore faut-il trouver quelqu’un pour la payer.","m":"retraite","q":"On pense que la répartition seule peut tenir ? Avec bientôt 1,6 actif par retraité, qui paiera les pensions de nos enfants ?","a4":["Garder une retraite de base par répartition pour tout le monde.","Y ajouter une retraite par capitalisation : un capital qui appartient vraiment à chacun.","Placer cette épargne dans nos PME et nos entreprises technologiques françaises.","Répartir l’effort sur tout le monde : les actifs travailleront jusqu’à 65 ans, et les pensions les plus élevées seront désindexées."],"cs":"Direction générale du Trésor, « Le système de retraite face aux défis démographiques », octobre 2026 ; Conseil d’orientation des retraites, rapport annuel 2026.","src":"programme de Nouvelle Énergie, volet Économie (unenouvelleenergie.fr/notre-programme).","k":"ret","fact":"En 1990, la France comptait plus de quatre personnes en âge de travailler pour une personne de plus de 65 ans. En 2025, il n’y en a plus que 2,5, et en 2070 ce sera 1,6.","ir":{"o":"il veut en finir avec notre modèle social.","rep":"La retraite de base reste. Il propose d’y ajouter une retraite par capitalisation, un capital qui appartient à chacun et qui finance en plus nos entreprises. C’est justement pour sauver la solidarité qu’il faut la compléter. Et si notre modèle social est si merveilleux, qui le copie ?"}},"pa":{"n":"Pouvoir d’achat","h":"À la fin du mois, y a toujours plus de mois que de pognon.","m":"budget","q":"On pense que le pouvoir d’achat viendra des hausses de salaire ou du blocage des prix ? Et si le premier levier, c’était tout simplement ce que l’État prélève ?","a4":["Baisser les prélèvements sur le travail grâce aux économies de l’État : plus de salaire net à la fin du mois.","Supprimer la taxe sur l’électricité d’ici 2028 : 8 à 9 milliards d’euros rendus aux ménages et aux entreprises.","Une allocation sociale unique, plus simple et plus lisible.","Suspendre l’interdiction de louer les logements classés F et G, le temps de refaire le diagnostic."],"src":"programme de Nouvelle Énergie, volets Économie et Environnement (unenouvelleenergie.fr/notre-programme).","k":"pa","fact":"47 % du coût d’un salarié part en prélèvements, contre 35 % dans les pays comparables.","ir":{"o":"c’est le candidat des riches.","rep":"Sa première mesure de pouvoir d’achat, c’est de baisser les prélèvements sur le travail, donc d’augmenter le salaire net de ceux qui travaillent. Et la suppression de la taxe sur l’électricité profite d’abord aux ménages pour qui la facture pèse le plus."}},"dette":{"n":"Dette publique","h":"Faites gaffe au Grisbi !","m":"dette","q":"On pense qu’on peut encore dépenser plus ? Avec 310 milliards empruntés en un an, qui remboursera, sinon nos enfants ?","a4":["80 milliards d’économies dès la première année : la baisse de la dépense conditionne tout le reste.","Supprimer ou fusionner les 1 200 agences de l’État.","400 000 départs en retraite de fonctionnaires non remplacés.","Réduire drastiquement les normes, qui coûtent cher à l’État comme aux entreprises."],"src":"programme de Nouvelle Énergie, volets Économie et International (unenouvelleenergie.fr/notre-programme).","k":"dette","fact":"La dette dépasse 3 500 milliards d’euros, avec 310 milliards empruntés cette année : un record.","ir":{"o":"il va retirer des infirmières !","rel":"Quand autant de personnel est occupé par des tâches bureaucratiques, ne pourrait-on pas en supprimer une partie pour à la fois réduire les dépenses et améliorer le service ?","rep":"Non. À l’hôpital, 34 % du personnel n’est pas soignant, contre 21 % en Allemagne. On peut réduire les effectifs globaux tout en ajoutant du personnel qui s’occupe des patients."}},"edu":{"n":"Éducation","h":"À l’école, y a ceux qui apprennent et ceux qui attendent la sonnerie.","m":"edu","q":"On pense que le problème de l’école, c’est le manque de moyens ? Alors pourquoi nos résultats baissent-ils plus vite que partout ailleurs dans l’OCDE ?","a4":["Lire, écrire, compter, raisonner : 60 % du temps du primaire au français et aux maths, et un certificat pour entrer au collège.","Du grec, du latin et de la philosophie dès le primaire.","Fin du collège unique : trois voies dès la 5e, et le préapprentissage dès la 4e.","Fin de la carte scolaire et chèque éducation : le même montant pour chaque élève, versé à l’école choisie par la famille.","Des chefs d’établissement autonomes pour le budget, le recrutement et le projet pédagogique.","Un vrai bac national, la fin de Parcoursup, et des profs augmentés de 25 à 30 % en cinq ans."],"src":"programme de Nouvelle Énergie, volet Éducation (unenouvelleenergie.fr/notre-programme).","k":"edu","fact":"La France connaît la plus forte baisse des pays de l’OCDE : −21 points en mathématiques, −19 en compréhension de l’écrit. Et 113 points séparent les élèves favorisés des défavorisés, l’écart le plus élevé des pays développés.","ir":{"o":"il veut privatiser l’école.","rep":"Non, il veut donner à toutes les familles le choix de trouver la meilleure école possible pour leur enfant, comme le font déjà les familles aisées en passant au privé ou en déménageant facilement. Avec le chèque éducation et la fin de la carte scolaire, c’est l’école libre pour tous !"}},"env":{"n":"Environnement et énergie","h":"C’est bien beau de sauver la planète, mais faudrait pas finir dans le noir.","m":"energie","q":"Si le climat est l’urgence absolue, comment justifier de se passer d’une électricité aussi peu carbonée que le nucléaire ?","a4":["Relancer le nucléaire : 6 EPR2 engagés, 8 programmés, et doubler l’effort sur l’hydraulique.","Sortir notre nucléaire du marché européen de l’électricité.","Abroger la PPE3 et suspendre les subventions aux renouvelables intermittents (9,1 milliards d’euros en 2025).","Supprimer la taxe sur l’électricité d’ici 2028, et supprimer les ZFE.","Miser sur l’innovation : une agence des technologies environnementales (capture du carbone, nucléaire avancé, hydrogène) et un plan pour notre sous-sol (géothermie, lithium d’Alsace)."],"src":"programme de Nouvelle Énergie, volet Environnement (unenouvelleenergie.fr/notre-programme).","k":"env","fact":"La France émet moins de 1 % du CO₂ mondial et a réduit ses émissions de 20 % depuis 1990. Son électricité est la plus décarbonée d’Europe : 6 g de CO₂ par kWh pour le nucléaire, 418 g pour une centrale à gaz. Et le code de l’environnement est passé de 100 000 à plus d’un million de mots en vingt ans.","ir":{"o":"il se fout de l’environnement.","rep":"Il veut une écologie par la science et l’investissement, pas par la taxe et l’interdit. Le nucléaire émet 70 fois moins de CO₂ que le gaz. Et à Cannes, il réutilise les eaux usées pour les espaces verts et chauffe des bâtiments grâce à la mer."}},"europe":{"n":"Europe","m":"europe","h":"Bruxelles, arrête de nous prendre le chou !","q":"On pense que les Français ont choisi les règles qu’on leur applique ? Ils ont dit non en 2005, et le traité est passé quand même. Alors, qui décide ?","a4":["Ni Frexit ni fédéralisme : une Europe des nations, où les chefs d’État et de gouvernement ont le dernier mot.","Des clauses d’exemption à la danoise pour l’asile et l’immigration.","Réviser l’article 55 de la Constitution : quand le Parlement le décide, la loi française s’applique.","Interdire toute surtransposition des directives européennes.","Coopérer entre États sur la défense et les technologies de rupture, avec une « DARPA européenne »."],"src":"programme de Nouvelle Énergie, volet Europe (unenouvelleenergie.fr/notre-programme).","k":"europe","fact":"Entre 2019 et 2024, l’Union européenne a produit plus de 13 000 actes juridiques, contre 3 500 aux États-Unis. Et en 2008, le traité de Lisbonne a été ratifié alors que les Français avaient rejeté la Constitution européenne par référendum.","ir":{"o":"il veut moins d’Europe.","rep":"Ni Frexit ni fédéralisme : il veut une Europe des nations, forte sur la défense et l’innovation, où les chefs d’État élus ont le dernier mot. Ce qu’il refuse, c’est que des règles s’imposent sans que les Français aient leur mot à dire."}},"immi":{"n":"Immigration et intégration","h":"Pour entrer, tout le monde a la clé. Pour sortir, personne ne trouve la porte.","m":"porte","q":"On pense que la France est trop dure en matière d’immigration ? Alors pourquoi quatre décisions d’expulsion sur cinq ne sont-elles jamais appliquées ?","a4":["Obtenir des exemptions à la danoise pour décider nous-mêmes de notre politique d’asile et d’immigration.","Expulsion automatique des délinquants et criminels étrangers condamnés.","Fin des aides non contributives pour les étrangers.","Dénoncer l’accord franco-algérien de 1968, avec les visas comme levier.","Faire primer la loi française quand le Parlement le décide."],"src":"programme de Nouvelle Énergie, volet Immigration (unenouvelleenergie.fr/notre-programme).","k":"immi","fact":"En 2023, 140 000 obligations de quitter le territoire (OQTF) ont été prononcées. Moins d’une sur cinq a été exécutée.","ir":{"o":"il a un problème avec les musulmans.","rep":"Ses propositions portent sur des règles, pas sur une religion : qui a le droit de rester, qui doit partir, et l’exécution des décisions de justice. Pour lui, chaque Français, quelles que soient son origine et ses croyances, est dépositaire de la culture française."}},"inst":{"n":"Institutions et État","h":"Dans ce pays, pour supprimer un formulaire, faut remplir trois formulaires.","m":"etat","q":"On pense que notre démocratie se porte bien ? Depuis 2005, les Français n’ont plus été consultés une seule fois par référendum. Normal ?","a4":["Rétablir le septennat.","Fusionner départements et régions en 50 provinces, avec la commune pour socle.","Décider au plus près : la subsidiarité inscrite dans la Constitution.","Un référendum d’initiative populaire vraiment utilisable, et un référendum ouvert à l’immigration, l’école, la justice et la dépense publique.","Un Conseil constitutionnel recentré sur la lettre de la Constitution, et les grandes nominations soumises à l’Assemblée nationale."],"src":"programme de Nouvelle Énergie, volets Institutions et Économie (unenouvelleenergie.fr/notre-programme).","k":"inst","fact":"La Constitution de 1958 a été révisée 25 fois. Aucun référendum n’a été organisé depuis 2005. Et l’État compte 1 200 agences et opérateurs.","ir":{"o":"il n’aime pas les fonctionnaires.","rep":"Il veut 320 000 fonctionnaires mieux payés et remis sur le terrain, avec moins de tâches administratives. À Cannes, il a impliqué les agents de la ville dans un travail plus utile et mieux rémunéré. Il a réduit les effectifs de 12 % sans un seul jour de grève. Et il a toujours dit que le changement de statut serait laissé au choix de chaque fonctionnaire ou professeur : seules les nouvelles recrues seraient contractuelles d’office."}},"inter":{"n":"International et défense","m":"monde","h":"Quand on doit de l’argent à tout le monde, on a du mal à hausser le ton.","q":"On pense que la paix est acquise ? Si demain la Chine coupe les terres rares, avec quoi fabrique-t-on nos téléphones, nos voitures et nos armes ?","a4":["Réduire nos dépendances critiques (terres rares, semi-conducteurs, médicaments, batteries) en rouvrant des capacités en Europe.","Se préparer à une guerre longue : stocks stratégiques, munitions, drones, et financement des PME de défense.","Ouvrir un dialogue sur le rôle de notre dissuasion en Europe, sans jamais partager la décision.","Dénoncer l’accord franco-algérien de 1968.","Rebâtir un vrai corps diplomatique de professionnels."],"src":"programme de Nouvelle Énergie, volet International (unenouvelleenergie.fr/notre-programme).","k":"inter","fact":"La Chine fournit 100 % des terres rares lourdes, et 64 % des achats d’armement des Européens viennent des États-Unis. L’Ukraine produit 7 millions de drones, la France quelques milliers. Et notre dette approche 116 % du PIB.","ir":{"o":"il veut nous préparer à la guerre.","rep":"Se préparer, c’est justement ce qui évite la guerre. Avec des stocks, des drones et moins de dépendances, la France pèse davantage, et notre dissuasion reste sous décision française."}},"justice":{"n":"Justice","m":"justice","h":"La justice est aveugle. Le cambrioleur, lui, a toute sa vue.","q":"On pense que la justice manque surtout de bienveillance ? Avec deux fois moins de juges que nos voisins, à qui profite vraiment sa lenteur ?","a4":["Recruter 5 000 magistrats et greffiers en cinq ans.","Construire les 20 000 places de prison qui manquent.","Exécuter réellement les peines prononcées.","Expulser automatiquement les délinquants et criminels étrangers.","Simplifier le droit pénal et généraliser le juge unique pour les affaires courantes.","Ouvrir la magistrature, dissoudre le Syndicat de la magistrature, et donner aux victimes toute leur place."],"src":"programme de Nouvelle Énergie, volet Justice (unenouvelleenergie.fr/notre-programme).","k":"justice","fact":"La France compte 3 procureurs et 11 juges pour 100 000 habitants, contre 12 et 22 en moyenne en Europe. Il faut 637 jours pour juger une affaire civile, et 2 à 4 ans en matière criminelle.","ir":{"o":"il veut mettre les juges au pas.","rep":"Il veut donner aux juges les moyens de travailler : 5 000 magistrats et greffiers de plus. Ce qu’il dissout, c’est un syndicat militant, pas l’indépendance de la justice, qui doit être impartiale pour tous."}},"num":{"n":"Numérique et IA","m":"num","h":"L’intelligence artificielle, c’est bien. Encore faut-il ne pas laisser les autres réfléchir à notre place.","q":"On pense que l’IA, c’est l’affaire des Américains et des Chinois ? Alors qui contrôlera demain les données de nos hôpitaux et de nos administrations ?","a4":["Construire des routeurs français, pour que nos entreprises, administrations et hôpitaux restent maîtres de leurs données.","Vendre l’électricité directement aux centres de calcul, avec des micro-centres installables en quelques mois.","Dans toute commande publique d’IA, pouvoir changer de fournisseur et récupérer ses données.","Un milliard d’euros de plus pour le quantique, une filière robotique et le premier rang spatial européen.","Une école recentrée sur la langue, le raisonnement, l’histoire et les œuvres."],"src":"programme de Nouvelle Énergie, volet Numérique (unenouvelleenergie.fr/notre-programme).","k":"num","fact":"L’intelligence artificielle transforme déjà le travail, le savoir, la médecine et jusqu’à la guerre.","ir":{"o":"il veut tout confier à l’IA.","rep":"Au contraire : il veut que la France maîtrise ses propres outils et ses données, et que l’école apprenne d’abord à lire, raisonner et connaître les œuvres. L’IA doit libérer les agents publics de la paperasse pour les rendre au terrain."}},"sante":{"n":"Santé","h":"À l’hôpital, le plus difficile ne devrait pas être d’obtenir un rendez-vous.","m":"sante","q":"On pense que l’hôpital manque surtout d’argent ? Avec 333 milliards d’euros par an et des médecins qui passent 20 heures par semaine à remplir des papiers, l’argent va-t-il vraiment aux soins ?","a4":["Supprimer les ARS : les moyens répartis par les préfets, les collectivités et les soignants.","Doubler le nombre d’étudiants en médecine d’ici 2030, avec la fin de Parcoursup et du PASS/LAS.","Liberté d’installation, avec des incitations là où les médecins manquent.","Dossier médical partagé et ordonnance électronique obligatoires, pour en finir avec les actes en double."],"src":"programme de Nouvelle Énergie, volet Santé (unenouvelleenergie.fr/notre-programme).","k":"sante","fact":"87 % du territoire est un désert médical, alors que 60 000 jeunes demandent chaque année à entrer en médecine. Un médecin passe 20 heures par semaine en tâches administratives, et les passages aux urgences ont doublé en trente ans.","ir":{"o":"il veut privatiser l’hôpital.","rep":"Supprimer les ARS, ce n’est pas privatiser : c’est rendre les décisions aux préfets, aux élus et aux soignants. Et il veut doubler le nombre de médecins formés."}},"secu":{"n":"Sécurité","m":"securite","h":"Le premier des droits, c’est de rentrer chez soi sans regarder derrière son épaule.","q":"On pense que la prévention suffit ? Alors pourquoi la France est-elle en tête des tentatives d’homicide en Europe ?","a4":["Une sanction dès la première infraction, avec de courtes peines réellement effectuées.","Plus d’excuse de minorité pour les crimes de sang, et des parents responsables financièrement.","La police municipale devient la troisième force de sécurité, armée si le maire le décide.","50 % des policiers sur le terrain au lieu de 37 %.","Asphyxier l’argent du narcotrafic : confiscation automatique des biens."],"src":"programme de Nouvelle Énergie, volet Sécurité (unenouvelleenergie.fr/notre-programme).","k":"secu","fact":"En 2024, la France est au 1er rang en Europe pour les tentatives d’homicide (4 290). Le narcotrafic pèse 7 milliards d’euros par an, et un policier passe la moitié de son temps en tâches administratives.","ir":{"o":"il veut un État policier.","rep":"Il veut des policiers dans la rue plutôt que derrière un bureau, et laisser chaque maire choisir l’organisation de sa police municipale. À Cannes, la sécurité s’est construite dans la proximité, avec les forces de l’ordre et les acteurs sociaux."}}},"C":[{"k":"agri","n":"Agriculture","h":"Les fruits, on les importe. Les emmerdes, on les produit sur place.","m":"agri"},{"k":"culture","n":"Culture","h":"La culture, c’est comme la confiture : moins on en a, plus on l’étale.","m":"culture"},{"n":"Économie","m":"eco","h":"Pour créer des emplois, faudrait déjà arrêter d’assommer ceux qui les créent.","subs":["eco","trav","ret","pa","dette"]},{"k":"edu","n":"Éducation","h":"À l’école, y a ceux qui apprennent et ceux qui attendent la sonnerie.","m":"edu"},{"k":"env","n":"Environnement et énergie","h":"C’est bien beau de sauver la planète, mais faudrait pas finir dans le noir.","m":"energie"},{"k":"europe","n":"Europe","h":"Bruxelles, arrête de nous prendre le chou !","m":"europe"},{"k":"immi","n":"Immigration et intégration","h":"Pour entrer, tout le monde a la clé. Pour sortir, personne ne trouve la porte.","m":"porte"},{"k":"inst","n":"Institutions et État","h":"Dans ce pays, pour supprimer un formulaire, faut remplir trois formulaires.","m":"etat"},{"k":"inter","n":"International et défense","h":"Quand on doit de l’argent à tout le monde, on a du mal à hausser le ton.","m":"monde"},{"k":"justice","n":"Justice","h":"La justice est aveugle. Le cambrioleur, lui, a toute sa vue.","m":"justice"},{"k":"num","n":"Numérique et IA","h":"L’intelligence artificielle, c’est bien. Encore faut-il ne pas laisser les autres réfléchir à notre place.","m":"num"},{"k":"sante","n":"Santé","h":"À l’hôpital, le plus difficile ne devrait pas être d’obtenir un rendez-vous.","m":"sante"},{"k":"secu","n":"Sécurité","h":"Le premier des droits, c’est de rentrer chez soi sans regarder derrière son épaule.","m":"securite"}],"OBJ":[["il veut nous faire bouffer des pesticides.","",["agri"]],["il est quand même sacrément réactionnaire.","",["culture"]],["il est libéral mode ultra.","",["eco"]],["il ne pense qu’aux patrons.","",["trav"]],["il veut en finir avec notre modèle social.","",["ret"]],["c’est le candidat des riches.","",["pa"]],["il va retirer des infirmières !","",["dette"]],["il veut privatiser l’école.","",["edu"]],["il se fout de l’environnement.","",["env"]],["il veut moins d’Europe.","",["europe"]],["il a un problème avec les musulmans.","",["immi"]],["il n’aime pas les fonctionnaires.","",["inst"]],["il veut nous préparer à la guerre.","",["inter"]],["il veut mettre les juges au pas.","",["justice"]],["il veut tout confier à l’IA.","",["num"]],["il veut privatiser l’hôpital.","",["sante"]],["il veut un État policier.","",["secu"]]],"RULES":[["Commencer par une vraie question.","« Qu’est-ce qui préoccupe le plus dans ce sujet ? » Une question sincère vaut mieux qu’un slogan."],["Laisser finir la phrase.","Ne pas préparer sa réplique pendant que l’autre parle. On écoute d’abord, on répond ensuite."],["Reformuler avant de contredire.","« Si je comprends bien, on pense que… » Vérifier qu’on répond au bon argument."],["Attaquer les idées, pas les personnes.","Éviter les procès d’intention, les étiquettes et les diagnostics psychologiques."],["Distinguer faits, opinions et prévisions.","Un chiffre doit avoir une source et une date. Une prévision n’est pas un résultat."],["Accepter les nuances.","On peut partager le diagnostic et diverger sur le remède. On peut aussi être partiellement d’accord."],["Reconnaître ce qu’on ne sait pas.","« Je ne sais pas, je vais vérifier » est une réponse respectable."],["Ne pas confondre anecdote et preuve.","Une expérience personnelle compte, mais ne suffit pas à décrire tout un pays."],["Savoir faire une pause.","Si le ton monte, on ralentit, on change de sujet ou on reprend plus tard. Le repas n’est pas un tribunal."],["Finir dignement.","On peut conclure par « On n’est pas d’accord, mais j’ai compris le point de vue ». Et passer le fromage."]],"PHR":["Qu’est-ce qui fait dire ça ?","Sur le constat, on est d’accord. C’est sur la solution qu’on diverge.","Sur ce point, c’est juste ; il faut aussi regarder l’effet secondaire.","Je préfère vérifier le chiffre avant de l’affirmer.","On peut reprendre ce sujet une autre fois, sans se gâcher le dîner."],"S":{"s1":"Ne nous","s2":"fâchons pas !","s3":"Petit manuel de discussion autour de David Lisnard sans gâcher Noël.","s4":"« On a toujours tort d’essayer d’avoir raison devant des gens qui ont toutes les bonnes raisons de croire qu’ils n’ont pas tort ! »","s5":"Rappel utile de Raymond Devos","s6":"01","s7":"Les 13 thèmes","s8":"On parle de quoi ?","s9":"Treize thèmes, une fiche chacun : le constat, la question qui fait réfléchir, les propositions de David Lisnard et l’idée reçue à démonter.","s10":"02","s11":"Les objections","s12":"Ton Lisnard…","s13":"Les piques entendues à table, accueillies sans agressivité et démêlées pièces à l’appui.","s14":"03","s15":"Petit manuel de savoir-vivre","s16":"Le grand débat, sans les grands éclats.","s17":"Dix règles pour discuter franchement et finir le repas ensemble.","s18":"On parle de quoi ?","s19":"Les treize thèmes du projet de David Lisnard. Choisissez une affiche : chaque fiche tient en quatre temps : le constat, la question qui fait réfléchir, les propositions, et l’idée reçue à démonter.","s20":"« Ton Lisnard… »","s21":"On part de la remarque, on la prend au sérieux, on sépare l’étiquette de la proposition réelle. Jamais de contre-attaque personnelle.","s22":"Le grand débat, sans les grands éclats.","s23":"Ce n’est pas un thème de plus : c’est le mode d’emploi du dîner. On n’est pas obligé d’être d’accord, on est simplement obligé de laisser l’autre finir sa phrase.","s24":"Petit manuel de savoir-vivre","s25":"Servi à toutes les tables, du potage au fromage.","s26":"Le ton monte ?","s27":"Tirez une carte et lisez-la à voix haute.","s28":"Des idées claires pour des débats apaisés.","s29":"Pourquoi ce site","s30":"Parce qu’on parle tous de politique à table, et qu’on finit souvent fâchés. Ce site présente les propositions de David Lisnard pour 2027, expliquées simplement, avec les questions et les arguments pour en parler sereinement en famille.","s31":"Comment s’en servir","s32":"Pour aller plus loin","s33":"Ce site est une initiative militante. Ce n’est pas un site officiel de Nouvelle Énergie. En cas de doute sur une proposition, la référence reste le programme publié sur unenouvelleenergie.fr."}}</script>
+<script id="app">{
+const RESET=':root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}';
+const PAGE0=document.getElementById("page").outerHTML,HEAD0=document.getElementById("head0").innerHTML.trim(),CSS0=document.getElementById("css").outerHTML;
+const STATE0=document.getElementById("state").textContent;
+let ST=JSON.parse(STATE0);
+const P="#F1E7CE",R="#A52F28",N="#243B48",O="#E8B94E";
+const SCH=[{bg:R,sun:O,a:N,b:P,num:P},{bg:N,sun:R,a:O,b:P,num:O},{bg:O,sun:P,a:R,b:N,num:N}];
+const pad=i=>String(i+1).padStart(2,"0");
+function rays(cx,cy,n,r,fill,op){let s="";for(let k=0;k<n;k++){const a0=k*2*Math.PI/n,a1=a0+Math.PI/n;s+=`<path d="M${cx} ${cy}L${(cx+r*Math.cos(a0)).toFixed(1)} ${(cy+r*Math.sin(a0)).toFixed(1)}L${(cx+r*Math.cos(a1)).toFixed(1)} ${(cy+r*Math.sin(a1)).toFixed(1)}Z"/>`}return `<g fill="${fill}" opacity="${op}">${s}</g>`}
+const spts=(cx,cy,n,r1,r2)=>{let p=[];for(let k=0;k<n*2;k++){const r=k%2?r2:r1,t=k*Math.PI/n-Math.PI/2;p.push((cx+r*Math.cos(t)).toFixed(1)+","+(cy+r*Math.sin(t)).toFixed(1))}return p.join(" ")};
+const M={
+agri:(a,b)=>`<path d="M-96 74Q0 46 96 74V90H-96Z" fill="${a}"/>${[-34,0,34].map((x,k)=>`<path d="M${x} 74Q${x+(k-1)*8} 10 ${x+(k-1)*22} -70" stroke="${a}" stroke-width="5" fill="none"/>${[0,1,2,3,4].map(j=>`<ellipse cx="${(x+(k-1)*(20-j*4)).toFixed(1)}" cy="${-64+j*15}" rx="7" ry="12" fill="${b}" stroke="${a}" stroke-width="2.5"/>`).join("")}`).join("")}<circle cx="70" cy="36" r="20" fill="${b}" stroke="${a}" stroke-width="3"/><path d="M70 16q3-10 12-12" stroke="${a}" stroke-width="4" fill="none"/>`,
+culture:(a,b)=>`<circle cx="-18" cy="-14" r="64" fill="${a}"/>${[0,1,2,3,4].map(k=>{const t=k*2*Math.PI/5-Math.PI/2;return `<circle cx="${(-18+38*Math.cos(t)).toFixed(1)}" cy="${(-14+38*Math.sin(t)).toFixed(1)}" r="15" fill="${b}"/>`}).join("")}<circle cx="-18" cy="-14" r="8" fill="${b}"/><path d="M26 30L100 62L86 92L12 60Z" fill="${a}"/>${[0,1,2,3].map(k=>`<rect x="${28+k*17}" y="${44+k*7.5}" width="9" height="8" fill="${b}"/>`).join("")}`,
+europe:(a,b)=>`<circle r="82" fill="${a}"/>${Array.from({length:12},(_,k)=>{const t=k*Math.PI/6;return `<polygon points="${spts(60*Math.cos(t),60*Math.sin(t),5,12,5)}" fill="${b}"/>`}).join("")}`,
+monde:(a,b)=>`<circle r="78" fill="${a}"/><g fill="none" stroke="${b}" stroke-width="4"><ellipse rx="32" ry="78"/><path d="M-78 0H78M-68-38H68M-68 38H68M0-78V78"/><circle r="78" stroke-width="6"/></g>`,
+num:(a,b)=>`${[-45,-15,15,45].map(p=>`<path d="M${p} -92V-60M${p} 60V92M-92 ${p}H-60M60 ${p}H92" stroke="${a}" stroke-width="7"/>`).join("")}<rect x="-64" y="-64" width="128" height="128" rx="8" fill="${a}"/><rect x="-38" y="-38" width="76" height="76" fill="${b}"/><text y="14" text-anchor="middle" font-family="Bowlby One SC" font-size="36" fill="${a}">IA</text>`,
+securite:(a,b)=>`<path d="M0-88L72-62V0C72 46 36 76 0 92C-36 76-72 46-72 0V-62Z" fill="${a}"/><path d="M0-68L54-48V0C54 34 27 58 0 70C-27 58-54 34-54 0V-48Z" fill="${b}"/><polygon points="${spts(0,0,5,36,15)}" fill="${a}"/>`,
+edu:(a,b)=>`<g transform="rotate(-4)"><rect x="-80" y="-58" width="160" height="112" rx="6" fill="${b}"/><rect x="-70" y="-48" width="140" height="92" fill="${a}"/><text x="0" y="8" text-anchor="middle" font-family="Bowlby One SC" font-size="30" fill="${P}">A B C</text><path d="M-46 26h58M-46 34h34" stroke="${P}" stroke-width="3" opacity=".6"/></g><g transform="translate(62 44) rotate(-35)"><rect x="-9" y="-62" width="18" height="92" fill="${b}" stroke="${a}" stroke-width="3"/><rect x="-9" y="-62" width="18" height="14" fill="${a}"/><path d="M-9 30L0 50L9 30Z" fill="${P}" stroke="${a}" stroke-width="3"/></g>`,
+sante:(a,b)=>`<path d="M-24-74h48v50h50v48h-50v50h-48v-50h-50v-48h50z" fill="${a}"/><polyline points="-96,2 -44,2 -28,-34 -8,40 10,-18 24,2 96,2" fill="none" stroke="${b}" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>`,
+travail:(a,b)=>`<path d="M-28-34v-18a8 8 0 0 1 8-8h40a8 8 0 0 1 8 8v18" fill="none" stroke="${a}" stroke-width="10"/><rect x="-80" y="-36" width="160" height="106" rx="10" fill="${a}"/><rect x="-80" y="0" width="160" height="12" fill="${b}"/><rect x="-15" y="-7" width="30" height="26" rx="3" fill="${b}" stroke="${a}" stroke-width="3"/>`,
+retraite:(a,b)=>`<rect x="-60" y="-80" width="120" height="13" rx="4" fill="${a}"/><rect x="-60" y="67" width="120" height="13" rx="4" fill="${a}"/><path d="M-46-67H46C46-20 10-12 10 0S46 20 46 67H-46C-46 20-10 12-10 0S-46-20-46-67Z" fill="${a}" opacity=".35"/><path d="M-46-67H46C46-20 10-12 10 0S46 20 46 67H-46C-46 20-10 12-10 0S-46-20-46-67Z" fill="none" stroke="${a}" stroke-width="6"/><path d="M-30-42H30L4-8H-4Z" fill="${b}"/><path d="M-36 64C-22 30 22 30 36 64Z" fill="${b}"/><path d="M0-8V50" stroke="${b}" stroke-width="3" stroke-dasharray="4 4"/>`,
+logement:(a,b)=>`<rect x="76" y="-98" width="9" height="168" fill="${a}"/><rect x="-26" y="-102" width="126" height="8" fill="${a}"/><path d="M6-94V-70" stroke="${a}" stroke-width="3"/><rect x="-2" y="-72" width="16" height="12" fill="${b}"/><path d="M-74-6L-4-66L66-6Z" fill="${b}"/><rect x="-62" y="-8" width="116" height="78" fill="${a}"/><rect x="-16" y="28" width="28" height="42" fill="${b}"/><rect x="-48" y="6" width="22" height="20" fill="${b}"/><rect x="22" y="6" width="22" height="20" fill="${b}"/>`,
+eco:(a,b)=>`<circle cx="60" cy="-100" r="12" fill="${b}" opacity=".75"/><circle cx="76" cy="-120" r="16" fill="${b}" opacity=".6"/><circle cx="98" cy="-132" r="12" fill="${b}" opacity=".45"/><rect x="48" y="-90" width="22" height="90" fill="${a}"/><rect x="48" y="-78" width="22" height="7" fill="${b}"/><path d="M-86 70V-6L-56-36V-6L-26-36V-6L4-36V-6H86V70Z" fill="${a}"/>${[-72,-42,-12,18,48].map(x=>`<rect x="${x}" y="14" width="18" height="22" fill="${b}"/>`).join("")}`,
+energie:(a,b)=>`${[0,1,2,3,4,5,6,7].map(k=>{const t=k*Math.PI/4-Math.PI/2;return `<line x1="${(62*Math.cos(t)).toFixed(1)}" y1="${(-22+62*Math.sin(t)).toFixed(1)}" x2="${(84*Math.cos(t)).toFixed(1)}" y2="${(-22+84*Math.sin(t)).toFixed(1)}" stroke="${b}" stroke-width="7" stroke-linecap="round"/>`}).join("")}<circle cx="0" cy="-22" r="48" fill="${b}"/><path d="M-16-12l8-18 8 18 8-18 8 18" fill="none" stroke="${a}" stroke-width="4"/><path d="M-12-12V26M12-12V26" stroke="${a}" stroke-width="3"/><rect x="-24" y="22" width="48" height="12" rx="3" fill="${a}"/><rect x="-21" y="36" width="42" height="10" rx="3" fill="${a}"/><rect x="-17" y="48" width="34" height="10" rx="3" fill="${a}"/><path d="M-8 60h16l-8 10z" fill="${a}"/>`,
+justice:(a,b)=>`<rect x="-6" y="-74" width="12" height="134" fill="${a}"/><path d="M-48 72h96l-12-16h-72z" fill="${a}"/><rect x="-84" y="-68" width="168" height="9" rx="4" fill="${a}"/><circle cx="0" cy="-76" r="11" fill="${b}"/><path d="M-76-60L-100 6M-76-60L-52 6M76-60L52 6M76-60L100 6" stroke="${a}" stroke-width="3"/><path d="M-104 6h56a28 22 0 0 1-56 0z" fill="${b}"/><path d="M48 6h56a28 22 0 0 1-56 0z" fill="${b}"/>`,
+porte:(a,b)=>`<path d="M-40 72H44L92 96H-74Z" fill="${b}" opacity=".45"/><rect x="-52" y="-84" width="104" height="160" fill="${a}"/><rect x="-40" y="-72" width="80" height="144" fill="${b}"/><path d="M-40-72L-6-60V62L-40 72Z" fill="${a}" stroke="${b}" stroke-width="2"/><circle cx="-14" cy="4" r="4" fill="${b}"/>`,
+ville:(a,b)=>[[-82,-28,46,98,a,b],[-30,-82,54,152,b,a],[28,-50,48,120,a,b]].map(([x,y,w,h,f,wf])=>{let s=`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}"/>`;for(let yy=y+10;yy<y+h-14;yy+=16)for(let xx=x+8;xx<x+w-12;xx+=14)s+=`<rect x="${xx}" y="${yy}" width="7" height="8" fill="${wf}" opacity=".85"/>`;return s}).join(""),
+etat:(a,b)=>`<g transform="rotate(-8)"><rect x="-86" y="-6" width="118" height="78" fill="${P}" stroke="${a}" stroke-width="3"/><rect x="-80" y="-14" width="118" height="78" fill="${P}" stroke="${a}" stroke-width="3"/>${[0,12,24,36].map(y=>`<path d="M-68 ${y}h${y==36?50:90}" stroke="${N}" stroke-width="3" opacity=".45"/>`).join("")}<circle cx="-16" cy="30" r="22" fill="none" stroke="${R}" stroke-width="4"/><text x="-16" y="37" text-anchor="middle" font-family="Bowlby One SC" font-size="18" fill="${R}">VU</text></g><circle cx="54" cy="-74" r="16" fill="${a}"/><rect x="46" y="-62" width="16" height="36" fill="${a}"/><rect x="24" y="-30" width="60" height="18" rx="3" fill="${b}" stroke="${a}" stroke-width="3"/>`,
+budget:(a,b)=>`${[0,1,2,3,4].map(k=>`<ellipse cx="76" cy="${58-k*12}" rx="22" ry="8" fill="${b}" stroke="${a}" stroke-width="3"/>`).join("")}<rect x="-80" y="-18" width="130" height="84" rx="10" fill="${a}"/><rect x="-80" y="-18" width="130" height="26" rx="8" fill="${b}" opacity=".9"/><circle cx="34" cy="-4" r="7" fill="${a}"/><circle cx="-22" cy="-50" r="22" fill="${b}" stroke="${a}" stroke-width="4"/><text x="-22" y="-41" text-anchor="middle" font-family="Bowlby One SC" font-size="24" fill="${a}">€</text>`,
+dette:(a,b)=>`<path d="M-56-86H44V58l-10 10-10-10-10 10-10-10-10 10-10-10-10 10-10-10-10 10-10-10Z" fill="${P}" stroke="${a}" stroke-width="3"/>${[-66,-52,-38,-24,-10,4,18].map((y,k)=>`<path d="M-42 ${y}h${k%2?46:66}" stroke="${N}" stroke-width="3" opacity=".45"/>`).join("")}<text x="-42" y="42" font-family="Bowlby One SC" font-size="15" fill="${R}">TOTAL ?</text><circle cx="56" cy="40" r="32" fill="${a}"/><text x="56" y="52" text-anchor="middle" font-family="Bowlby One SC" font-size="34" fill="${b}">€</text>`,
+cle:(a,b)=>`<g transform="rotate(-28)"><circle cx="-54" cy="0" r="30" fill="none" stroke="${a}" stroke-width="18"/><circle cx="-54" cy="0" r="30" fill="none" stroke="${b}" stroke-width="3" stroke-dasharray="6 6"/><rect x="-26" y="-9" width="112" height="18" fill="${a}"/><rect x="58" y="9" width="12" height="26" fill="${a}"/><rect x="76" y="9" width="10" height="16" fill="${a}"/></g>`
+};
+function poster(t,i,tag){const s=SCH[i%3],id="ht"+i+tag;return `<svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Affiche du thème ${t.n}"><defs><pattern id="${id}" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.7" fill="#000" opacity=".22"/></pattern></defs><rect width="300" height="400" fill="${s.bg}"/>${rays(150,300,20,520,s.b,.1)}<circle cx="150" cy="196" r="108" fill="${s.sun}"/><rect y="292" width="300" height="108" fill="url(#${id})"/><ellipse cx="150" cy="276" rx="92" ry="10" fill="#000" opacity=".2"/><g transform="translate(150 200)">${M[t.m](s.a,s.b)}</g><rect x="11" y="11" width="278" height="378" fill="none" stroke="${P}" stroke-width="3" opacity=".85"/><text x="26" y="54" font-family="Bowlby One SC" font-size="32" fill="${s.num}">${pad(i)}</text></svg>`}
+
+
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let editing=false,dirty=false;
+const ed=p=>` data-p="${p}"${editing?' contenteditable="plaintext-only"':""}`;
+const li=(a,b)=>`<ul>${a.map((x,i)=>`<li${ed(b+"."+i)}>${esc(x)}</li>`).join("")}</ul>`;
+const chF=c=>c.subs?c.subs.map(k=>ST.F[k]):[ST.F[c.k]];
+const cn=c=>c.k?ST.F[c.k].n:c.n, ch_h=c=>c.k?ST.F[c.k].h:c.h;
+const where=k=>{for(let i=0;i<ST.C.length;i++){const c=ST.C[i];if(c.k===k)return "theme-"+pad(i);if(c.subs){const j=c.subs.indexOf(k);if(j>=0)return "theme-"+pad(i)+"-"+(j+1)}}return "themes"};
+const $=id=>document.getElementById(id),ch=$("ch");
+
+function renderStatic(){document.querySelectorAll("[data-s]").forEach(el=>{const v=ST.S[el.dataset.s];if(v!=null&&el.textContent!==v)el.textContent=v})}
+function renderGrid(){$("grid").innerHTML=ST.C.map((c,i)=>`<a class="tc" href="#theme-${pad(i)}"><div class="pst">${poster({n:cn(c),m:c.m},i,"g")}</div><div><b>${esc(cn(c))}</b><i>« ${esc(ch_h(c))} »</i></div></a>`).join("")}
+
+/* chapitre */
+let cur=0,sub=0,act=0;
+const fi=()=>chF(ST.C[cur])[sub];
+const lastSub=()=>!ST.C[cur].subs||sub===ST.C[cur].subs.length-1;
+function renderAct(){const t=fi(),k="F."+t.k;
+ $("fiche").innerHTML=`<section class="fb fb-fact"><h3>Le constat</h3><p${ed(k+".fact")}>${esc(t.fact||"")}</p>${t.cs?`<small>Sources : ${esc(t.cs)}</small>`:""}</section>`
+ +`<section class="fb fb-q"><h3>Pour lancer la conversation</h3><p class="qq"${ed(k+".q")}>${esc(t.q)}</p></section>`
+ +`<section class="fb fb-prop"><h3>Ce que propose David Lisnard</h3>${li(t.a4,k+".a4")}<p class="src">Source : <span${ed(k+".src")}>${esc(t.src)}</span></p></section>`
+ +(t.ir?`<section class="fb fb-ir"><h3>L’idée reçue à démonter</h3><p class="iro">« Ton Lisnard, <span${ed(k+".ir.o")}>${esc(t.ir.o)}</span> »</p><p class="irr"><b>Ce qu’on peut répondre :</b> <span${ed(k+".ir.rep")}>${esc(t.ir.rep)}</span></p></section>`:"");
+ $("an").textContent=lastSub()?"Thème suivant ›":"Sous-thème suivant ›";
+}
+function setEd(el,p,v){el.dataset.p=p;el.textContent=v;if(editing)el.setAttribute("contenteditable","plaintext-only");else el.removeAttribute("contenteditable")}
+function renderChapter(){const c=ST.C[cur],t=fi(),k="F."+t.k;
+ $("chposter").innerHTML=poster({n:cn(c),m:c.m},cur,"c");
+ setEd($("chtitle"),c.k?"F."+c.k+".n":"C."+cur+".n",cn(c));$("chpos").textContent="Thème "+pad(cur)+" sur "+ST.C.length;
+ $("subtabs").hidden=!c.subs;$("subtabs").innerHTML=c.subs?c.subs.map((s,j)=>`<a href="#theme-${pad(cur)}-${j+1}" aria-current="${j===sub}">${esc(ST.F[s].n)}</a>`).join(""):"";
+ setEd($("chhook"),k+".h",t.h);
+ renderAct();
+}
+function openTheme(i,s){cur=i;sub=s;act=0;renderChapter();if(ch.hidden){ch.hidden=false;document.body.style.overflow="hidden"}ch.scrollTop=0;$("chx").focus()}
+function closeTheme(){ch.hidden=true;document.body.style.overflow=""}
+function route(){const m=location.hash.match(/^#theme-(\d\d)(?:-(\d))?$/);if(m&&+m[1]>=1&&+m[1]<=ST.C.length){const c=ST.C[+m[1]-1];let s=m[2]?+m[2]-1:0;if(!c.subs||s>=c.subs.length)s=0;openTheme(+m[1]-1,s)}else if(!ch.hidden)closeTheme()}
+window.addEventListener("hashchange",route);
+$("chx").onclick=()=>{closeTheme();location.hash="themes"};
+$("chp").onclick=()=>{location.hash="theme-"+pad((cur+ST.C.length-1)%ST.C.length)};
+$("chn").onclick=()=>{location.hash="theme-"+pad((cur+1)%ST.C.length)};
+$("an").onclick=()=>{if(!lastSub()){location.hash="theme-"+pad(cur)+"-"+(sub+2)}else $("chn").click()};
+document.addEventListener("keydown",e=>{if(ch.hidden||e.target.isContentEditable)return;if(e.key==="Escape")$("chx").click();if(e.key==="ArrowRight")$("an").click()});
+
+/* objections */
+let sel=0;
+function renderBubbles(){$("bubbles").innerHTML=ST.OBJ.map((o,k)=>`<button class="bub" data-k="${k}" aria-pressed="${k===sel}"><em>Ton Lisnard,</em> ${esc(ST.F[o[2][0]].ir.o)}</button>`).join("")}
+function renderObj(){const o=ST.OBJ[sel],t=ST.F[o[2][0]],k="F."+t.k;
+ $("panel").innerHTML=`<h3>« Ton Lisnard, <span${ed(k+".ir.o")}>${esc(t.ir.o)}</span> »</h3><ol>
+ <li><div><b>Répondre sur le fond</b><p><span${ed(k+".ir.rep")}>${esc(t.ir?t.ir.rep:"")}</span></p></div></li>
+ <li><div><b>Relancer</b><p>« <span${ed(k+(t.ir&&t.ir.rel?".ir.rel":".q"))}>${esc(t.ir&&t.ir.rel?t.ir.rel:t.q)}</span> »</p>${o[2].map(x=>`<a class="go" href="#${where(x)}">Ouvrir : ${esc(ST.F[x].n)} ›</a>`).join("")}</div></li></ol>`;
+ document.querySelectorAll(".bub").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.k===sel));
+}
+$("bubbles").onclick=e=>{const b=e.target.closest(".bub");if(b){sel=+b.dataset.k;renderObj();if(innerWidth<900)$("panel").scrollIntoView({behavior:"smooth",block:"start"})}};
+
+/* savoir-vivre */
+function renderRules(){$("rules").innerHTML=ST.RULES.map((r,k)=>`<li><b><span>${k+1}</span><i class="rt"${ed("RULES."+k+".0")}>${esc(r[0])}</i></b><p${ed("RULES."+k+".1")}>${esc(r[1])}</p></li>`).join("");
+ $("phr").innerHTML=ST.PHR.map((p,k)=>`<li><span class="qq"${ed("PHR."+k)}>${esc(p)}</span><button data-k="${k}">Copier</button></li>`).join("")}
+let lastCard=8;
+$("drawbtn").onclick=()=>{const RU=ST.RULES;let k;do{k=Math.floor(Math.random()*RU.length)}while(k===lastCard);lastCard=k;const c=$("card");c.classList.remove("flip");void c.offsetWidth;c.classList.add("flip");c.innerHTML=`<div class="n">${k+1}</div><b>${esc(RU[k][0])}</b><p>${esc(RU[k][1])}</p>`};
+$("phr").onclick=async e=>{const b=e.target.closest("button");if(!b)return;try{await navigator.clipboard.writeText(ST.PHR[+b.dataset.k]);b.textContent="Copié"}catch(err){b.textContent="À noter"}setTimeout(()=>b.textContent="Copier",1600)};
+
+function renderAll(){renderStatic();renderGrid();renderBubbles();renderObj();renderRules();if(!ch.hidden)renderChapter()}
+renderAll();route();
+
+/* édition */
+function setPath(p,v){const a=p.split(".");let o=ST;for(let i=0;i<a.length-1;i++)o=o[a[i]];o[a[a.length-1]]=v}
+const bar=$("edbar"),bEd=$("edtoggle"),bSave=$("edsave"),bUndo=$("edundo"),msg=$("edmsg");
+function say(t){msg.textContent=t}
+function setEditing(on){editing=on;document.body.classList.toggle("editing",on);
+ document.querySelectorAll("[data-s],[data-p]").forEach(el=>{if(on)el.setAttribute("contenteditable","plaintext-only");else el.removeAttribute("contenteditable")});
+ bEd.textContent=on?"Terminer":"Modifier le site";bSave.hidden=!on;bUndo.hidden=!on;if(on)say("Clique sur un texte pour le modifier.");else say(dirty?"Modifications non enregistrées.":"")}
+function markDirty(v){dirty=v;bSave.disabled=!v;bUndo.disabled=!v}
+document.addEventListener("input",e=>{if(!editing)return;const el=e.target.closest&&e.target.closest("[data-s],[data-p]");if(!el)return;
+ const v=el.textContent.replace(/\s+/g," ").trim();
+ if(el.dataset.s)ST.S[el.dataset.s]=v;else setPath(el.dataset.p,v);markDirty(true);say("Modifications non enregistrées.")});
+document.addEventListener("click",e=>{if(editing&&e.target.closest("[contenteditable]")&&e.target.closest("a"))e.preventDefault()},true);
+document.addEventListener("keydown",e=>{if(editing&&e.key==="Enter"&&e.target.isContentEditable){e.preventDefault();e.target.blur()}});
+function buildHTML(){const st=JSON.stringify(ST).replace(/</g,"\\u003c");
+ return '<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>'+RESET+'</style></head><body>'
+ +'<template id="head0">'+HEAD0+'</template>\n'+HEAD0+"\n"+CSS0+"\n"+PAGE0+"\n"+'<script type="application/json" id="state">'+st+'</'+'script>\n<script id="app">'+$("app").textContent+'</'+'script>\n</body></html>'}
+bEd.onclick=()=>setEditing(!editing);
+bUndo.onclick=()=>{ST=JSON.parse(STATE0);markDirty(false);renderAll();setEditing(editing);say("Modifications annulées.")};
+bSave.onclick=async()=>{if(!art)return;bSave.disabled=true;say("Enregistrement…");const html=buildHTML();
+ try{try{await art.publish({"index.html":html})}catch(err){if(err&&(err.code==="capability_disabled"||err.code==="capability_removed"))await art.publish(html);else throw err}
+  markDirty(false);say("Enregistré. Tout le monde voit la nouvelle version.")}
+ catch(err){const c=err&&err.code;
+  if(c==="conflict")say("Quelqu’un a enregistré entre-temps : la page se recharge sur sa version.");
+  else if(c==="not_writer"||c==="not_granted"||c==="not_declared"){bar.hidden=true}
+  else if(c==="rate_limited"){say("Trop d’enregistrements rapprochés : réessaie dans une minute.");bSave.disabled=false}
+  else{say("L’enregistrement a échoué. Réessaie.");bSave.disabled=false}}};
+let art=null;
+(async()=>{try{const [a,u]=await Promise.all([window.claude?.use?.("artifact"),window.claude?.use?.("user")]);if(!a||!u)return;if(!(await u.canEdit()))return;art=a;bar.hidden=false}catch(e){}})();
+}</script>
+</body></html>
